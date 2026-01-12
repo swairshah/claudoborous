@@ -1,0 +1,549 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/swair/work/projects/claudoborous
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 129
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 28
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "#2a2a2b"
+    foreground: "#bbbbbb"
+    cursor: "#bbbbbb"
+    black: "#000000"
+    red: "#eb746c"
+    green: "#377c20"
+    yellow: "#fefb51"
+    blue: "#5fafd7"
+    magenta: "#ec7df8"
+    cyan: "#8be9fd"
+    white: "#bbbbbb"
+    brightBlack: "#676767"
+    brightRed: "#ee8d88"
+    brightGreen: "#97f676"
+    brightYellow: "#fefb51"
+    brightBlue: "#89adee"
+    brightMagenta: "#f0a0f9"
+    brightCyan: "#8ad7d8"
+    brightWhite: "#f1f1f1"
+  
+# Records, feel free to edit them
+records:
+  - delay: 731
+    content: "Did you move a lot of KOREAN STEAK KNIVES this trip, Dingy?\r\n"
+  - delay: 138
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1517
+    content: p
+  - delay: 204
+    content: "\bpy"
+  - delay: 96
+    content: t
+  - delay: 92
+    content: h
+  - delay: 71
+    content: o
+  - delay: 113
+    content: 'n'
+  - delay: 129
+    content: ' '
+  - delay: 523
+    content: 'n'
+  - delay: 85
+    content: a
+  - delay: 96
+    content: 'n'
+  - delay: 153
+    content: "ocode.py\e[1m \e[0m"
+  - delay: 409
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 28
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 2123
+    content: c
+  - delay: 145
+    content: h
+  - delay: 76
+    content: e
+  - delay: 163
+    content: c
+  - delay: 95
+    content: k
+  - delay: 101
+    content: ' '
+  - delay: 375
+    content: 'n'
+  - delay: 112
+    content: a
+  - delay: 84
+    content: 'n'
+  - delay: 81
+    content: o
+  - delay: 334
+    content: c
+  - delay: 806
+    content: o
+  - delay: 86
+    content: d
+  - delay: 172
+    content: e
+  - delay: 64
+    content: .
+  - delay: 194
+    content: p
+  - delay: 52
+    content: 'y'
+  - delay: 173
+    content: ' '
+  - delay: 180
+    content: a
+  - delay: 92
+    content: 'n'
+  - delay: 80
+    content: d
+  - delay: 128
+    content: ' '
+  - delay: 36
+    content: c
+  - delay: 189
+    content: r
+  - delay: 96
+    content: e
+  - delay: 60
+    content: a
+  - delay: 128
+    content: t
+  - delay: 76
+    content: e
+  - delay: 127
+    content: ' '
+  - delay: 80
+    content: a
+  - delay: 108
+    content: ' '
+  - delay: 135
+    content: t
+  - delay: 203
+    content: 'y'
+  - delay: 269
+    content: "\b \b"
+  - delay: 65
+    content: s
+  - delay: 117
+    content: ' '
+  - delay: 125
+    content: i
+  - delay: 90
+    content: m
+  - delay: 195
+    content: p
+  - delay: 88
+    content: l
+  - delay: 162
+    content: e
+  - delay: 80
+    content: m
+  - delay: 105
+    content: e
+  - delay: 61
+    content: 'n'
+  - delay: 106
+    content: t
+  - delay: 76
+    content: a
+  - delay: 88
+    content: t
+  - delay: 80
+    content: i
+  - delay: 32
+    content: o
+  - delay: 72
+    content: 'n'
+  - delay: 60
+    content: ' '
+  - delay: 76
+    content: i
+  - delay: 64
+    content: 'n'
+  - delay: 80
+    content: ' '
+  - delay: 152
+    content: t
+  - delay: 211
+    content: 'y'
+  - delay: 104
+    content: p
+  - delay: 96
+    content: e
+  - delay: 136
+    content: s
+  - delay: 104
+    content: c
+  - delay: 186
+    content: r
+  - delay: 68
+    content: i
+  - delay: 76
+    content: p
+  - delay: 77
+    content: t
+  - delay: 156
+    content: ' '
+  - delay: 92
+    content: d
+  - delay: 104
+    content: i
+  - delay: 87
+    content: r
+  - delay: 125
+    content: .
+  - delay: 56
+    content: ' '
+  - delay: 321
+    content: m
+  - delay: 59
+    content: a
+  - delay: 115
+    content: k
+  - delay: 52
+    content: e
+  - delay: 112
+    content: ' '
+  - delay: 60
+    content: s
+  - delay: 118
+    content: u
+  - delay: 52
+    content: r
+  - delay: 61
+    content: e
+  - delay: 84
+    content: ' '
+  - delay: 83
+    content: t
+  - delay: 64
+    content: o
+  - delay: 72
+    content: ' '
+  - delay: 64
+    content: f
+  - delay: 88
+    content: o
+  - delay: 148
+    content: l
+  - delay: 139
+    content: l
+  - delay: 137
+    content: o
+  - delay: 76
+    content: w
+  - delay: 99
+    content: ' '
+  - delay: 242
+    content: t
+  - delay: 140
+    content: s
+  - delay: 117
+    content: ' '
+  - delay: 95
+    content: c
+  - delay: 60
+    content: o
+  - delay: 76
+    content: 'n'
+  - delay: 72
+    content: v
+  - delay: 127
+    content: e
+  - delay: 116
+    content: 'n'
+  - delay: 104
+    content: t
+  - delay: 165
+    content: i
+  - delay: 79
+    content: o
+  - delay: 40
+    content: 'n'
+  - delay: 67
+    content: s
+  - delay: 547
+    content: ' '
+  - delay: 110
+    content: a
+  - delay: 80
+    content: 'n'
+  - delay: 108
+    content: d
+  - delay: 88
+    content: ' '
+  - delay: 850
+    content: ','
+  - delay: 109
+    content: e
+  - delay: 329
+    content: "\b \b"
+  - delay: 124
+    content: "\b \b"
+  - delay: 200
+    content: l
+  - delay: 67
+    content: e
+  - delay: 52
+    content: t
+  - delay: 32
+    content: ' '
+  - delay: 92
+    content: m
+  - delay: 409
+    content: e
+  - delay: 86
+    content: ' '
+  - delay: 121
+    content: r
+  - delay: 85
+    content: u
+  - delay: 170
+    content: 'n'
+  - delay: 77
+    content: ' '
+  - delay: 114
+    content: b
+  - delay: 84
+    content: u
+  - delay: 164
+    content: 'n'
+  - delay: 99
+    content: ' '
+  - delay: 134
+    content: r
+  - delay: 68
+    content: u
+  - delay: 192
+    content: 'n'
+  - delay: 64
+    content: ' '
+  - delay: 687
+    content: 'n'
+  - delay: 64
+    content: a
+  - delay: 150
+    content: 'n'
+  - delay: 124
+    content: o
+  - delay: 583
+    content: c
+  - delay: 122
+    content: o
+  - delay: 80
+    content: d
+  - delay: 161
+    content: e
+  - delay: 1237
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2000
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mnanocode.py\e[0m)\r\n  \e[2m⎿     1| # /// script ... +261 lines\e[0m\r\n\r\n\e[32m⏺ Glob\e[0m(\e[2mtypescript/**/*\e[0m)\r\n  \e[2m⎿  none\e[0m\r\n\r\n\e[32m⏺ Read\e[0m(\e[2mpackage.json\e[0m)\r\n  \e[2m⎿  error: [Errno 2] No such file or directory: 'package.json'\e[0m\r\n"
+  - delay: 2764
+    content: "\r\n\e[36m⏺\e[0m Now I'll create the TypeScript implementation and package.json:\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mmkdir -p typescript\e[0m)\r\n"
+  - delay: 6
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 28564
+    content: "\r\n\e[32m⏺ Write\e[0m(\e[2mtypescript/nanocode.ts\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mpackage.json\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2867
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && bun \e[0m)\r\n"
+  - delay: 330
+    content: "  \e[2m⎿  bun install v1.2.19 (aad3abea) ... +8 lines\e[0m\r\n"
+  - delay: 2847
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && echo\e[0m)\r\n"
+  - delay: 5
+    content: "  \e[2m⎿  /bin/sh: timeout: command not found\e[0m\r\n"
+  - delay: 2128
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && bun \e[0m)\r\n"
+  - delay: 30002
+    content: "  \e[2m⎿  error: Command 'cd /Users/swair/work/projects/claudoborous &...\e[0m\r\n"
+  - delay: 3705
+    content: "\r\n\e[36m⏺\e[0m The script runs (it timed out waiting for input). Let me verify it compiles without issues:\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && bun \e[0m)\r\n"
+  - delay: 10
+    content: "  \e[2m⎿  Transpiled file in 2ms ... +3 lines\e[0m\r\n"
+  - delay: 3162
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && bun \e[0m)\r\n"
+  - delay: 685
+    content: "  \e[2m⎿  error: Script not found \"typecheck\" ... +11 lines\e[0m\r\n"
+  - delay: 3803
+    content: "\r\n\e[36m⏺\e[0m Need to fix the glob import (it's async in v11). Let me fix:\r\n\r\n\e[32m⏺ Edit\e[0m(\e[2mtypescript/nanocode.ts\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2952
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd /Users/swair/work/projects/claudoborous && bun \e[0m)\r\n"
+  - delay: 268
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 3556
+    content: "\r\n\e[36m⏺\e[0m Done. Created `typescript/nanocode.ts` with:\r\n- Same tool implementations (read, write, edit, glob, grep, bash)\r\n- Same API calling logic and agentic loop\r\n- Same colored output formatting\r\n- TypeScript conventions (interfaces, type annotations, camelCase)\r\n\r\nRun with: `bun run nanocode`\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 4201
+    content: "^D\b\b"
+  - delay: 5
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 567
+    content: b
+  - delay: 140
+    content: u
+  - delay: 264
+    content: 'n'
+  - delay: 441
+    content: "\b \b"
+  - delay: 251
+    content: "\b \b"
+  - delay: 64
+    content: c
+  - delay: 83
+    content: d
+  - delay: 88
+    content: ' '
+  - delay: 232
+    content: "\b \b"
+  - delay: 252
+    content: "\b \b"
+  - delay: 33
+    content: "\b \b"
+  - delay: 212
+    content: c
+  - delay: 57
+    content: d
+  - delay: 438
+    content: "\b \b"
+  - delay: 155
+    content: "\b \b"
+  - delay: 500
+    content: "\r\n\e[?2004l\r\r\nzsh: command not found: b\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 305
+    content: c
+  - delay: 66
+    content: "\bcd"
+  - delay: 132
+    content: ' '
+  - delay: 177
+    content: t
+  - delay: 164
+    content: "ypescript\e[1m/\e[0m"
+  - delay: 370
+    content: "\b\e[0m \b\e[?2004l\r\r\n\e]2;Swairs-MacBook-Pro:~/work/projects/claudoborous/typescript\a\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/typescript > \e[00m\e[K\e[?2004h"
+  - delay: 584
+    content: b
+  - delay: 87
+    content: "\bbu"
+  - delay: 196
+    content: 'n'
+  - delay: 88
+    content: ' '
+  - delay: 85
+    content: r
+  - delay: 60
+    content: u
+  - delay: 168
+    content: 'n'
+  - delay: 79
+    content: ' '
+  - delay: 158
+    content: 'n'
+  - delay: 67
+    content: a
+  - delay: 131
+    content: 'n'
+  - delay: 134
+    content: "\e[32m\e[39m\e[32m\e[39m\e[32m\e[39m\e[32m\e[39m\e[32m\e[39m\e[32m\e[39mocode"
+  - delay: 413
+    content: "\e[?2004l\r\r\n\e[0m\e[2m\e[35m$\e[0m \e[2m\e[1mbun run typescript/nanocode.ts\e[0m\r\n"
+  - delay: 21
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1G\e[0J\e[1m\e[34m❯\e[0m \e[3G"
+  - delay: 722
+    content: h
+  - delay: 98
+    content: i
+  - delay: 229
+    content: "\r\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2830
+    content: "\r\n\e[36m⏺\e[0m Hi! How can I help you today?\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1G\e[0J\e[1m\e[34m❯\e[0m \e[3G"
+  - delay: 3439
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/typescript > \e[00m\e[K\e[?2004h"
+  - delay: 1161
+    content: "\e[?2004l\r\r\n"

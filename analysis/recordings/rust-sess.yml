@@ -1,0 +1,595 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/swair/work/projects/claudoborous
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 129
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 28
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "#2a2a2b"
+    foreground: "#bbbbbb"
+    cursor: "#bbbbbb"
+    black: "#000000"
+    red: "#eb746c"
+    green: "#377c20"
+    yellow: "#fefb51"
+    blue: "#5fafd7"
+    magenta: "#ec7df8"
+    cyan: "#8be9fd"
+    white: "#bbbbbb"
+    brightBlack: "#676767"
+    brightRed: "#ee8d88"
+    brightGreen: "#97f676"
+    brightYellow: "#fefb51"
+    brightBlue: "#89adee"
+    brightMagenta: "#f0a0f9"
+    brightCyan: "#8ad7d8"
+    brightWhite: "#f1f1f1"
+  
+# Records, feel free to edit them
+records:
+  - delay: 736
+    content: "When a shepherd goes to kill a wolf, and takes his dog along to see\r\nthe sport, he should take care to avoid mistakes.  The dog has certain\r\nrelationships to the wolf the shepherd may have forgotten.\r\n\t\t-- Robert Pirsig, \"Zen and the Art of Motorcycle Maintenance\"\r\n"
+  - delay: 141
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 3455
+    content: p
+  - delay: 223
+    content: "\bpy"
+  - delay: 74
+    content: t
+  - delay: 117
+    content: h
+  - delay: 48
+    content: o
+  - delay: 95
+    content: 'n'
+  - delay: 108
+    content: ' '
+  - delay: 192
+    content: 'n'
+  - delay: 151
+    content: a
+  - delay: 81
+    content: 'n'
+  - delay: 171
+    content: "ocode.py\e[1m \e[0m"
+  - delay: 466
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 28
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 635
+    content: c
+  - delay: 96
+    content: h
+  - delay: 95
+    content: e
+  - delay: 118
+    content: c
+  - delay: 96
+    content: k
+  - delay: 126
+    content: ' '
+  - delay: 304
+    content: 'n'
+  - delay: 118
+    content: a
+  - delay: 76
+    content: 'n'
+  - delay: 103
+    content: o
+  - delay: 160
+    content: c
+  - delay: 132
+    content: o
+  - delay: 87
+    content: d
+  - delay: 153
+    content: e
+  - delay: 100
+    content: .
+  - delay: 170
+    content: p
+  - delay: 84
+    content: 'y'
+  - delay: 115
+    content: ' '
+  - delay: 155
+    content: a
+  - delay: 92
+    content: 'n'
+  - delay: 83
+    content: d
+  - delay: 86
+    content: ' '
+  - delay: 74
+    content: c
+  - delay: 155
+    content: r
+  - delay: 131
+    content: a
+  - delay: 152
+    content: t
+  - delay: 118
+    content: e
+  - delay: 288
+    content: "\b \b"
+  - delay: 126
+    content: "\b \b"
+  - delay: 130
+    content: "\b \b"
+  - delay: 15
+    content: e
+  - delay: 85
+    content: a
+  - delay: 103
+    content: t
+  - delay: 83
+    content: e
+  - delay: 105
+    content: ' '
+  - delay: 65
+    content: a
+  - delay: 125
+    content: ' '
+  - delay: 71
+    content: s
+  - delay: 101
+    content: i
+  - delay: 76
+    content: m
+  - delay: 119
+    content: i
+  - delay: 387
+    content: l
+  - delay: 75
+    content: a
+  - delay: 60
+    content: r
+  - delay: 109
+    content: ' '
+  - delay: 112
+    content: i
+  - delay: 80
+    content: m
+  - delay: 163
+    content: p
+  - delay: 72
+    content: l
+  - delay: 90
+    content: e
+  - delay: 103
+    content: m
+  - delay: 79
+    content: e
+  - delay: 98
+    content: 'n'
+  - delay: 73
+    content: t
+  - delay: 68
+    content: a
+  - delay: 96
+    content: t
+  - delay: 19
+    content: i
+  - delay: 72
+    content: o
+  - delay: 44
+    content: 'n'
+  - delay: 68
+    content: ' '
+  - delay: 93
+    content: i
+  - delay: 43
+    content: 'n'
+  - delay: 72
+    content: ' '
+  - delay: 73
+    content: r
+  - delay: 271
+    content: u
+  - delay: 95
+    content: s
+  - delay: 88
+    content: t
+  - delay: 87
+    content: ' '
+  - delay: 132
+    content: i
+  - delay: 65
+    content: 'n'
+  - delay: 59
+    content: ' '
+  - delay: 133
+    content: t
+  - delay: 149
+    content: h
+  - delay: 358
+    content: "\b \b"
+  - delay: 128
+    content: "\b \b"
+  - delay: 127
+    content: r
+  - delay: 108
+    content: i
+  - delay: 52
+    content: s
+  - delay: 237
+    content: "\b \b"
+  - delay: 148
+    content: "\b \b"
+  - delay: 179
+    content: u
+  - delay: 18
+    content: s
+  - delay: 45
+    content: t
+  - delay: 104
+    content: ' '
+  - delay: 91
+    content: d
+  - delay: 64
+    content: i
+  - delay: 124
+    content: r
+  - delay: 202
+    content: .
+  - delay: 110
+    content: ' '
+  - delay: 276
+    content: m
+  - delay: 76
+    content: a
+  - delay: 136
+    content: k
+  - delay: 68
+    content: e
+  - delay: 128
+    content: ' '
+  - delay: 83
+    content: s
+  - delay: 101
+    content: u
+  - delay: 56
+    content: r
+  - delay: 64
+    content: e
+  - delay: 80
+    content: ' '
+  - delay: 84
+    content: t
+  - delay: 88
+    content: o
+  - delay: 80
+    content: ' '
+  - delay: 20
+    content: f
+  - delay: 123
+    content: o
+  - delay: 159
+    content: l
+  - delay: 144
+    content: l
+  - delay: 120
+    content: o
+  - delay: 56
+    content: w
+  - delay: 96
+    content: ' '
+  - delay: 56
+    content: r
+  - delay: 150
+    content: u
+  - delay: 84
+    content: s
+  - delay: 88
+    content: t
+  - delay: 76
+    content: ' '
+  - delay: 111
+    content: c
+  - delay: 56
+    content: o
+  - delay: 92
+    content: 'n'
+  - delay: 75
+    content: v
+  - delay: 125
+    content: e
+  - delay: 183
+    content: 'n'
+  - delay: 154
+    content: t
+  - delay: 132
+    content: i
+  - delay: 77
+    content: o
+  - delay: 43
+    content: 'n'
+  - delay: 20
+    content: s
+  - delay: 247
+    content: .
+  - delay: 75
+    content: ' '
+  - delay: 1206
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2212
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mnanocode.py\e[0m)\r\n  \e[2m⎿     1| # /// script ... +261 lines\e[0m\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la rust/ 2>/dev/null || echo \"rust directory d\e[0m)\r\n"
+  - delay: 8
+    content: "  \e[2m⎿  total 0 ... +2 lines\e[0m\r\n"
+  - delay: 5420
+    content: "\r\n\e[36m⏺\e[0m Now I have a good understanding of the Python implementation. It's a minimal Claude coding assistant with:\r\n1. Tool implementations (read, write, edit, glob, grep, bash)\r\n2. API client for Anthropic\r\n3. Interactive REPL with colored output\r\n4. Agentic loop for tool calls\r\n\r\nLet me create a Rust implementation following Rust conventions:\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mrust/Cargo.toml\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 44086
+    content: "\r\n\e[32m⏺ Write\e[0m(\e[2mrust/src/main.rs\e[0m)\r\n  \e[2m⎿  error: [Errno 2] No such file or directory: 'rust/src/main.r...\e[0m\r\n"
+  - delay: 2591
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mmkdir -p rust/src\e[0m)\r\n"
+  - delay: 6
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 42779
+    content: "\r\n\e[32m⏺ Write\e[0m(\e[2mrust/src/main.rs\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 4540
+    content: "\r\n\e[32m⏺ Edit\e[0m(\e[2mrust/Cargo.toml\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 1692
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo build 2>&1\e[0m)\r\n"
+  - delay: 7214
+    content: "  \e[2m⎿  Updating crates.io index ... +128 lines\e[0m\r\n"
+  - delay: 4191
+    content: "\r\n\e[32m⏺ Edit\e[0m(\e[2mrust/src/main.rs\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 1777
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo build 2>&1\e[0m)\r\n"
+  - delay: 432
+    content: "  \e[2m⎿  Compiling nanocode v0.1.0 (/Users/swair/work/projects/claudo ... +1 lines\e[0m\r\n"
+  - delay: 2492
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo clippy 2>&1 | head -50\e[0m)\r\n"
+  - delay: 1374
+    content: "  \e[2m⎿  Checking stable_deref_trait v1.2.1 ... +49 lines\e[0m\r\n"
+  - delay: 2923
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo clippy 2>&1 | tail -30\e[0m)\r\n"
+  - delay: 1772
+    content: "  \e[2m⎿  | ... +29 lines\e[0m\r\n"
+  - delay: 3123
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo clippy --fix --bin \"nanocode\" --a\e[0m)\r\n"
+  - delay: 37
+    content: "  \e[2m⎿  error: no VCS found for this package and `cargo fix` can pot...\e[0m\r\n"
+  - delay: 2608
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo clippy --fix --bin \"nanocode\" --a\e[0m)\r\n"
+  - delay: 300
+    content: "  \e[2m⎿  Checking nanocode v0.1.0 (/Users/swair/work/projects/claudob ... +2 lines\e[0m\r\n"
+  - delay: 2737
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd rust && cargo build --release 2>&1\e[0m)\r\n"
+  - delay: 7754
+    content: "  \e[2m⎿  Compiling proc-macro2 v1.0.105 ... +84 lines\e[0m\r\n"
+  - delay: 2533
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mrust/src/main.rs\e[0m)\r\n  \e[2m⎿     1| //! nanocode - minimal claude code alternative ... +474 lines\e[0m\r\n"
+  - delay: 7932
+    content: "\r\n\e[36m⏺\e[0m Done. Created `rust/src/main.rs` and `rust/Cargo.toml`. The Rust implementation:\r\n\r\n\e[1mFeatures:\e[0m\r\n- Same 6 tools: `read`, `write`, `edit`, `glob`, `grep`, `bash`\r\n- Interactive REPL with `rustyline` (line editing, history)\r\n- ANSI colored output\r\n- Agentic loop for tool calls\r\n- Same commands: `/q` or `exit` to quit, `/c` to clear conversation\r\n\r\n\e[1mRust conventions followed:\e[0m\r\n- Snake_case for functions (`tool_read`, `run_tool`)\r\n- `const` for constants\r\n- Proper error handling with `Result` and `map_err`\r\n- Idiomatic iterators and method chaining\r\n- `#[serde(rename = \"...\")]` for field mapping\r\n- Doc comment at module level\r\n- No unused imports (clippy-clean)\r\n\r\n\e[1mDependencies:\e[0m\r\n- `serde` + `serde_json` for JSON handling\r\n- `ureq` for HTTP client\r\n- `glob` and `regex` for file operations\r\n- `rustyline` for REPL\r\n- `termsize` for terminal width\r\n\r\nRun with: `cd rust && cargo run --release`\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 4991
+    content: "^D\b\b"
+  - delay: 5
+    content: "python nanocode.py  82.62s user 10.80s system 53% cpu 2:53.28 total\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1074
+    content: c
+  - delay: 64
+    content: "\bcd"
+  - delay: 62
+    content: ' '
+  - delay: 150
+    content: r
+  - delay: 130
+    content: "ust\e[1m/\e[0m"
+  - delay: 299
+    content: "\b\e[0m \b\e[?2004l\r\r\n\e]2;Swairs-MacBook-Pro:~/work/projects/claudoborous/rust\a\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/rust > \e[00m\e[K\e[?2004h"
+  - delay: 59
+    content: l
+  - delay: 65
+    content: "\bls"
+  - delay: 124
+    content: "\e[?2004l\r\r\nCargo.lock Cargo.toml \e[34msrc\e[39;49m\e[0m        \e[34mtarget\e[39;49m\e[0m\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/rust > \e[00m\e[K\e[?2004h"
+  - delay: 265
+    content: c
+  - delay: 76
+    content: "\bca"
+  - delay: 146
+    content: r
+  - delay: 189
+    content: g
+  - delay: 74
+    content: o
+  - delay: 138
+    content: ' '
+  - delay: 244
+    content: r
+  - delay: 225
+    content: u
+  - delay: 201
+    content: 'n'
+  - delay: 96
+    content: ' '
+  - delay: 148
+    content: '-'
+  - delay: 113
+    content: '-'
+  - delay: 125
+    content: r
+  - delay: 61
+    content: e
+  - delay: 207
+    content: l
+  - delay: 36
+    content: e
+  - delay: 94
+    content: a
+  - delay: 131
+    content: s
+  - delay: 67
+    content: e
+  - delay: 136
+    content: "\e[?2004l\r\r\n"
+  - delay: 41
+    content: "\e[1m\e[32m    Finished\e[0m \e]8;;https://doc.rust-lang.org/cargo/reference/profiles.html#default-profiles\e\\`release` profile [optimized]\e]8;;\e\\ target(s) in 0.03s\r\n\e[1m\e[32m     Running\e[0m `target/release/nanocode`\r\n"
+  - delay: 146
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous/rust\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[?2004h\r\e[K\e[1m\e[34m❯\e[0m \r\e[2C"
+  - delay: 697
+    content: h
+  - delay: 71
+    content: i
+  - delay: 187
+    content: "\e[?2004l\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2261
+    content: "\r\n\e[36m⏺\e[0m Hi! How can I help you with your Rust project today?\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[?2004h\r\e[K\e[1m\e[34m❯\e[0m \r\e[2C"
+  - delay: 2365
+    content: w
+  - delay: 66
+    content: h
+  - delay: 80
+    content: a
+  - delay: 145
+    content: s
+  - delay: 186
+    content: t
+  - delay: 271
+    content: "\r\e[K\e[1m\e[34m❯\e[0m whas\r\e[6C"
+  - delay: 113
+    content: "\r\e[K\e[1m\e[34m❯\e[0m wha\r\e[5C"
+  - delay: 92
+    content: t
+  - delay: 40
+    content: s
+  - delay: 84
+    content: ' '
+  - delay: 88
+    content: i
+  - delay: 56
+    content: 'n'
+  - delay: 72
+    content: ' '
+  - delay: 28
+    content: t
+  - delay: 111
+    content: h
+  - delay: 84
+    content: e
+  - delay: 353
+    content: "\r\e[K\e[1m\e[34m❯\e[0m whats in th\r\e[13C"
+  - delay: 185
+    content: i
+  - delay: 56
+    content: s
+  - delay: 96
+    content: ' '
+  - delay: 124
+    content: p
+  - delay: 83
+    content: r
+  - delay: 76
+    content: o
+  - delay: 177
+    content: j
+  - delay: 51
+    content: e
+  - delay: 175
+    content: c
+  - delay: 151
+    content: t
+  - delay: 120
+    content: "\e[?2004l\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2772
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la\e[0m)\r\n"
+  - delay: 9
+    content: "  \e[2m⎿  total 56 ... +6 lines\e[0m\r\n\r\n\e[32m⏺ Read\e[0m(\e[2mCargo.toml\e[0m)\r\n  \e[2m⎿     1| [package] ... +13 lines\e[0m\r\n"
+  - delay: 2606
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mfind src -type f -name \"*.rs\" | head -20\e[0m)\r\n"
+  - delay: 8
+    content: "  \e[2m⎿  src/main.rs\e[0m\r\n"
+  - delay: 2247
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2msrc/main.rs\e[0m)\r\n  \e[2m⎿     1| //! nanocode - minimal claude code alternative ... +473 lines\e[0m\r\n"
+  - delay: 6304
+    content: "\r\n\e[36m⏺\e[0m This is \e[1mnanocode\e[0m - a minimal Claude Code alternative written in Rust (~470 lines).\r\n\r\n\e[1mWhat it does:\e[0m\r\n- Interactive CLI coding assistant powered by Claude (claude-opus-4-5)\r\n- Agentic loop that can use tools autonomously\r\n\r\n\e[1mTools available:\e[0m\r\n| Tool | Description |\r\n|------|-------------|\r\n| `read` | Read files with line numbers |\r\n| `write` | Write content to files |\r\n| `edit` | Find/replace in files |\r\n| `glob` | Find files by pattern (sorted by mtime) |\r\n| `grep` | Search files with regex |\r\n| `bash` | Run shell commands |\r\n\r\n\e[1mDependencies:\e[0m serde, serde_json, ureq (HTTP), glob, regex, rustyline (readline), termsize\r\n\r\n\e[1mCommands:\e[0m `/q` or `exit` to quit, `/c` to clear conversation\r\n\r\n\e[1mUsage:\e[0m Set `ANTHROPIC_API_KEY` env var and run it. It's basically a lightweight terminal-based Claude coding assistant!\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[?2004h\r\e[K\e[1m\e[34m❯\e[0m \r\e[2C"
+  - delay: 3455
+    content: "\e[?2004l\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/rust > \e[00m\e[K\e[?2004h"
+  - delay: 959
+    content: "\e[?2004l\r\r\n"

@@ -1,0 +1,475 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/swair/work/projects/claudoborous
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 129
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 28
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "#2a2a2b"
+    foreground: "#bbbbbb"
+    cursor: "#bbbbbb"
+    black: "#000000"
+    red: "#eb746c"
+    green: "#377c20"
+    yellow: "#fefb51"
+    blue: "#5fafd7"
+    magenta: "#ec7df8"
+    cyan: "#8be9fd"
+    white: "#bbbbbb"
+    brightBlack: "#676767"
+    brightRed: "#ee8d88"
+    brightGreen: "#97f676"
+    brightYellow: "#fefb51"
+    brightBlue: "#89adee"
+    brightMagenta: "#f0a0f9"
+    brightCyan: "#8ad7d8"
+    brightWhite: "#f1f1f1"
+  
+# Records, feel free to edit them
+records:
+  - delay: 731
+    content: "Long computations which yield zero are probably all for naught.\r\n"
+  - delay: 139
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 397
+    content: p
+  - delay: 224
+    content: "\bpy"
+  - delay: 96
+    content: t
+  - delay: 88
+    content: h
+  - delay: 49
+    content: o
+  - delay: 111
+    content: 'n'
+  - delay: 80
+    content: ' '
+  - delay: 267
+    content: 'n'
+  - delay: 131
+    content: a
+  - delay: 84
+    content: 'n'
+  - delay: 144
+    content: "ocode.py\e[1m \e[0m"
+  - delay: 893
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 27
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 627
+    content: c
+  - delay: 219
+    content: e
+  - delay: 316
+    content: "\b \b"
+  - delay: 218
+    content: h
+  - delay: 71
+    content: e
+  - delay: 154
+    content: c
+  - delay: 56
+    content: k
+  - delay: 84
+    content: ' '
+  - delay: 127
+    content: 'n'
+  - delay: 102
+    content: a
+  - delay: 52
+    content: 'n'
+  - delay: 83
+    content: o
+  - delay: 173
+    content: c
+  - delay: 150
+    content: o
+  - delay: 80
+    content: d
+  - delay: 156
+    content: e
+  - delay: 111
+    content: .
+  - delay: 216
+    content: p
+  - delay: 97
+    content: 'y'
+  - delay: 184
+    content: ' '
+  - delay: 1136
+    content: c
+  - delay: 208
+    content: r
+  - delay: 74
+    content: e
+  - delay: 32
+    content: a
+  - delay: 131
+    content: t
+  - delay: 69
+    content: e
+  - delay: 118
+    content: ' '
+  - delay: 96
+    content: a
+  - delay: 102
+    content: ' '
+  - delay: 120
+    content: s
+  - delay: 85
+    content: i
+  - delay: 39
+    content: m
+  - delay: 127
+    content: i
+  - delay: 241
+    content: l
+  - delay: 67
+    content: a
+  - delay: 44
+    content: r
+  - delay: 71
+    content: ' '
+  - delay: 446
+    content: p
+  - delay: 283
+    content: "\b \b"
+  - delay: 222
+    content: i
+  - delay: 72
+    content: m
+  - delay: 182
+    content: p
+  - delay: 31
+    content: l
+  - delay: 120
+    content: e
+  - delay: 78
+    content: m
+  - delay: 85
+    content: e
+  - delay: 86
+    content: 'n'
+  - delay: 83
+    content: t
+  - delay: 422
+    content: a
+  - delay: 186
+    content: t
+  - delay: 83
+    content: i
+  - delay: 48
+    content: o
+  - delay: 52
+    content: 'n'
+  - delay: 79
+    content: ' '
+  - delay: 73
+    content: i
+  - delay: 48
+    content: 'n'
+  - delay: 80
+    content: ' '
+  - delay: 168
+    content: C
+  - delay: 266
+    content: ' '
+  - delay: 171
+    content: i
+  - delay: 50
+    content: 'n'
+  - delay: 73
+    content: ' '
+  - delay: 286
+    content: C
+  - delay: 277
+    content: ' '
+  - delay: 123
+    content: d
+  - delay: 73
+    content: i
+  - delay: 117
+    content: r
+  - delay: 181
+    content: .
+  - delay: 130
+    content: ' '
+  - delay: 4522
+    content: m
+  - delay: 77
+    content: a
+  - delay: 92
+    content: k
+  - delay: 81
+    content: e
+  - delay: 91
+    content: ' '
+  - delay: 1268
+    content: u
+  - delay: 276
+    content: "\b \b"
+  - delay: 72
+    content: s
+  - delay: 268
+    content: u
+  - delay: 114
+    content: r
+  - delay: 52
+    content: e
+  - delay: 64
+    content: ' '
+  - delay: 111
+    content: t
+  - delay: 65
+    content: o
+  - delay: 92
+    content: ' '
+  - delay: 36
+    content: f
+  - delay: 104
+    content: o
+  - delay: 172
+    content: l
+  - delay: 140
+    content: l
+  - delay: 148
+    content: o
+  - delay: 99
+    content: w
+  - delay: 130
+    content: ' '
+  - delay: 144
+    content: C
+  - delay: 120
+    content: ' '
+  - delay: 208
+    content: c
+  - delay: 226
+    content: o
+  - delay: 121
+    content: 'n'
+  - delay: 88
+    content: v
+  - delay: 136
+    content: e
+  - delay: 237
+    content: 'n'
+  - delay: 143
+    content: t
+  - delay: 138
+    content: i
+  - delay: 64
+    content: o
+  - delay: 40
+    content: 'n'
+  - delay: 35
+    content: s
+  - delay: 371
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 3102
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mnanocode.py\e[0m)\r\n  \e[2m⎿     1| # /// script ... +261 lines\e[0m\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la C/ 2>/dev/null || echo \"C directory does no\e[0m)\r\n"
+  - delay: 6
+    content: "  \e[2m⎿  C directory does not exist\e[0m\r\n"
+  - delay: 2160
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mmkdir -p C\e[0m)\r\n"
+  - delay: 6
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 76365
+    content: "\r\n\e[36m⏺\e[0m Now I'll create a C implementation following C conventions (snake_case, proper memory management, modular structure):\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mC/nanocode.c\e[0m)\r\n  \e[2m⎿  error: 'content'\e[0m\r\n"
+  - delay: 77538
+    content: "\r\n\e[32m⏺ Write\e[0m(\e[2mC/nanocode.c\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 6286
+    content: "\r\n\e[36m⏺\e[0m Now let's create a Makefile for easy compilation:\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mC/Makefile\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2862
+    content: "\r\n\e[36m⏺\e[0m Let's verify the build works:\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mcd C && make 2>&1\e[0m)\r\n"
+  - delay: 882
+    content: "  \e[2m⎿  gcc -Wall -Wextra -std=c11 -O2 -I/opt/homebrew/include -I/us ... +11 lines\e[0m\r\n"
+  - delay: 3861
+    content: "\r\n\e[36m⏺\e[0m Need to rename the callback function to avoid conflict with curl's typedef:\r\n\r\n\e[32m⏺ Edit\e[0m(\e[2mC/nanocode.c\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 3156
+    content: "\r\n\e[32m⏺ Edit\e[0m(\e[2mC/nanocode.c\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2504
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd C && make 2>&1\e[0m)\r\n"
+  - delay: 99
+    content: "  \e[2m⎿  gcc -Wall -Wextra -std=c11 -O2 -I/opt/homebrew/include -I/us...\e[0m\r\n"
+  - delay: 3368
+    content: "\r\n\e[36m⏺\e[0m Compiles successfully. Let's verify it runs:\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mcd C && ./nanocode <<< \"/q\"\e[0m)\r\n"
+  - delay: 124
+    content: "  \e[2m⎿  \e[1mnanocode\e[0m | \e[2mclaude-sonnet-4-20250514 | /Users/swa ... +3 lines\e[0m\r\n"
+  - delay: 6034
+    content: "\r\n\e[36m⏺\e[0m The C implementation is complete. Here's a summary:\r\n\r\n\e[1mCreated files in `C/`:\e[0m\r\n\r\n1. \e[1m`nanocode.c`\e[0m - Full C implementation with:\r\n   - All 6 tools: `read`, `write`, `edit`, `glob`, `grep`, `bash`\r\n   - libcurl for HTTP requests\r\n   - cJSON for JSON parsing\r\n   - ANSI color output\r\n   - Proper memory management (malloc/free)\r\n   - Snake_case naming convention\r\n   - Agentic loop for tool execution\r\n   - Error handling throughout\r\n\r\n2. \e[1m`Makefile`\e[0m - Build system with:\r\n   - macOS Homebrew path detection\r\n   - Debug build target\r\n   - Install target\r\n   - Clean target\r\n\r\n\e[1mDependencies required:\e[0m\r\n- `libcurl` - HTTP client\r\n- `cjson` - JSON parsing (install via `brew install cjson` on macOS)\r\n\r\n\e[1mUsage:\e[0m\r\n```bash\r\ncd C\r\nmake\r\n./nanocode\r\n```\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 8915
+    content: "^D\b\b"
+  - delay: 5
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1049
+    content: c
+  - delay: 79
+    content: "\bcd"
+  - delay: 68
+    content: ' '
+  - delay: 171
+    content: C
+  - delay: 205
+    content: "\e[1m/\e[0m"
+  - delay: 379
+    content: "\b\e[0m \b\e[?2004l\r\r\n\e]2;Swairs-MacBook-Pro:~/work/projects/claudoborous/C\a\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/C > \e[00m\e[K\e[?2004h"
+  - delay: 132
+    content: l
+  - delay: 64
+    content: "\bls"
+  - delay: 116
+    content: "\e[?2004l\r\r\nMakefile   \e[1m\e[31mnanocode\e[39;49m\e[0m   nanocode.c\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/C > \e[00m\e[K\e[?2004h"
+  - delay: 769
+    content: .
+  - delay: 35
+    content: "\b./"
+  - delay: 242
+    content: 'n'
+  - delay: 73
+    content: a
+  - delay: 96
+    content: 'n'
+  - delay: 124
+    content: "ocode\e[1m \e[0m"
+  - delay: 322
+    content: "\b\e[0m \b\e[?2004l\r\r\n\e[1mnanocode\e[0m | \e[2mclaude-sonnet-4-20250514 | /Users/swair/work/projects/claudoborous/C\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 541
+    content: h
+  - delay: 82
+    content: i
+  - delay: 196
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 1760
+    content: "\r\n\e[36m⏺\e[0m Hello! I'm here to help you with coding tasks. I can read, write, and edit files, search for patterns, run shell commands, and more. What would you like to work on today?\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 2186
+    content: w
+  - delay: 86
+    content: h
+  - delay: 76
+    content: a
+  - delay: 44
+    content: t
+  - delay: 120
+    content: s
+  - delay: 119
+    content: ' '
+  - delay: 150
+    content: i
+  - delay: 67
+    content: 'n'
+  - delay: 64
+    content: ' '
+  - delay: 77
+    content: t
+  - delay: 95
+    content: h
+  - delay: 64
+    content: i
+  - delay: 80
+    content: s
+  - delay: 122
+    content: ' '
+  - delay: 128
+    content: d
+  - delay: 41
+    content: i
+  - delay: 279
+    content: r
+  - delay: 199
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 1444
+    content: "\r\n\e[36m⏺\e[0m I'll check what's in the current directory for you.\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la\e[0m)\r\n"
+  - delay: 6
+    content: "  \e[2m⎿  total 136 ... +5 lines\e[0m\r\n"
+  - delay: 2286
+    content: "\r\n\e[36m⏺\e[0m The directory contains:\r\n- `Makefile` - build configuration file (579 bytes)\r\n- `nanocode` - executable file (37,496 bytes)\r\n- `nanocode.c` - C source code file (23,274 bytes)\r\n\r\nThis appears to be a C project called \"nanocode\" with its source code, compiled executable, and build instructions. Would you like me to examine any of these files?\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 2816
+    content: "^C\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/C > \e[00m\e[K\e[?2004h"
+  - delay: 2103
+    content: "\e[?2004l\r\r\n"

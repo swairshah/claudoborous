@@ -1,0 +1,491 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/swair/work/projects/claudoborous
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 129
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 28
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "#2a2a2b"
+    foreground: "#bbbbbb"
+    cursor: "#bbbbbb"
+    black: "#000000"
+    red: "#eb746c"
+    green: "#377c20"
+    yellow: "#fefb51"
+    blue: "#5fafd7"
+    magenta: "#ec7df8"
+    cyan: "#8be9fd"
+    white: "#bbbbbb"
+    brightBlack: "#676767"
+    brightRed: "#ee8d88"
+    brightGreen: "#97f676"
+    brightYellow: "#fefb51"
+    brightBlue: "#89adee"
+    brightMagenta: "#f0a0f9"
+    brightCyan: "#8ad7d8"
+    brightWhite: "#f1f1f1"
+  
+# Records, feel free to edit them
+records:
+  - delay: 839
+    content: "Your own qualities will help prevent your advancement in the world.\r\n"
+  - delay: 155
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 869
+    content: p
+  - delay: 235
+    content: "\bpy"
+  - delay: 113
+    content: t
+  - delay: 95
+    content: h
+  - delay: 65
+    content: o
+  - delay: 120
+    content: 'n'
+  - delay: 96
+    content: ' '
+  - delay: 821
+    content: 'n'
+  - delay: 133
+    content: a
+  - delay: 85
+    content: 'n'
+  - delay: 39
+    content: o
+  - delay: 194
+    content: "code.py\e[1m \e[0m"
+  - delay: 377
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 55
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 1212
+    content: c
+  - delay: 90
+    content: h
+  - delay: 92
+    content: e
+  - delay: 135
+    content: c
+  - delay: 72
+    content: k
+  - delay: 103
+    content: ' '
+  - delay: 109
+    content: 'n'
+  - delay: 96
+    content: a
+  - delay: 76
+    content: 'n'
+  - delay: 52
+    content: o
+  - delay: 207
+    content: c
+  - delay: 139
+    content: o
+  - delay: 120
+    content: d
+  - delay: 167
+    content: e
+  - delay: 84
+    content: .
+  - delay: 177
+    content: p
+  - delay: 63
+    content: 'y'
+  - delay: 164
+    content: ' '
+  - delay: 144
+    content: a
+  - delay: 93
+    content: 'n'
+  - delay: 104
+    content: d
+  - delay: 88
+    content: ' '
+  - delay: 76
+    content: c
+  - delay: 176
+    content: r
+  - delay: 83
+    content: e
+  - delay: 32
+    content: a
+  - delay: 116
+    content: t
+  - delay: 69
+    content: e
+  - delay: 156
+    content: ' '
+  - delay: 51
+    content: a
+  - delay: 169
+    content: ' '
+  - delay: 75
+    content: s
+  - delay: 84
+    content: i
+  - delay: 72
+    content: m
+  - delay: 90
+    content: i
+  - delay: 970
+    content: l
+  - delay: 87
+    content: a
+  - delay: 56
+    content: r
+  - delay: 84
+    content: ' '
+  - delay: 76
+    content: i
+  - delay: 84
+    content: m
+  - delay: 155
+    content: p
+  - delay: 64
+    content: o
+  - delay: 12
+    content: l
+  - delay: 99
+    content: e
+  - delay: 189
+    content: m
+  - delay: 281
+    content: "\b \b"
+  - delay: 146
+    content: "\b \b"
+  - delay: 157
+    content: "\b \b"
+  - delay: 315
+    content: "\b \b"
+  - delay: 174
+    content: l
+  - delay: 89
+    content: e
+  - delay: 86
+    content: m
+  - delay: 84
+    content: e
+  - delay: 81
+    content: 'n'
+  - delay: 95
+    content: t
+  - delay: 85
+    content: a
+  - delay: 84
+    content: t
+  - delay: 88
+    content: i
+  - delay: 40
+    content: o
+  - delay: 108
+    content: 'n'
+  - delay: 96
+    content: ' '
+  - delay: 92
+    content: i
+  - delay: 60
+    content: 'n'
+  - delay: 73
+    content: ' '
+  - delay: 47
+    content: t
+  - delay: 102
+    content: h
+  - delay: 56
+    content: e
+  - delay: 80
+    content: ' '
+  - delay: 88
+    content: g
+  - delay: 95
+    content: o
+  - delay: 159
+    content: ' '
+  - delay: 126
+    content: d
+  - delay: 107
+    content: i
+  - delay: 96
+    content: r
+  - delay: 130
+    content: e
+  - delay: 200
+    content: c
+  - delay: 176
+    content: t
+  - delay: 56
+    content: o
+  - delay: 115
+    content: r
+  - delay: 80
+    content: 'y'
+  - delay: 231
+    content: .
+  - delay: 119
+    content: ' '
+  - delay: 96
+    content: m
+  - delay: 65
+    content: a
+  - delay: 160
+    content: e
+  - delay: 104
+    content: ' '
+  - delay: 203
+    content: "\b \b"
+  - delay: 133
+    content: "\b \b"
+  - delay: 157
+    content: k
+  - delay: 80
+    content: e
+  - delay: 79
+    content: ' '
+  - delay: 105
+    content: s
+  - delay: 74
+    content: u
+  - delay: 139
+    content: r
+  - delay: 76
+    content: e
+  - delay: 92
+    content: ' '
+  - delay: 116
+    content: t
+  - delay: 73
+    content: o
+  - delay: 67
+    content: ' '
+  - delay: 84
+    content: f
+  - delay: 107
+    content: o
+  - delay: 157
+    content: l
+  - delay: 131
+    content: l
+  - delay: 150
+    content: o
+  - delay: 64
+    content: w
+  - delay: 122
+    content: ' '
+  - delay: 72
+    content: g
+  - delay: 72
+    content: o
+  - delay: 88
+    content: ' '
+  - delay: 584
+    content: c
+  - delay: 116
+    content: o
+  - delay: 170
+    content: 'n'
+  - delay: 124
+    content: v
+  - delay: 145
+    content: e
+  - delay: 491
+    content: 'n'
+  - delay: 242
+    content: t
+  - delay: 148
+    content: i
+  - delay: 56
+    content: o
+  - delay: 56
+    content: 'n'
+  - delay: 28
+    content: s
+  - delay: 135
+    content: ' '
+  - delay: 1264
+    content: "\b \b"
+  - delay: 266
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2614
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mnanocode.py\e[0m)\r\n  \e[2m⎿     1| # /// script ... +261 lines\e[0m\r\n\r\n\e[32m⏺ Glob\e[0m(\e[2mgo/**/*.go\e[0m)\r\n  \e[2m⎿  none\e[0m\r\n"
+  - delay: 2735
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la go/ 2>/dev/null || echo \"go directory does \e[0m)\r\n"
+  - delay: 8
+    content: "  \e[2m⎿  total 0 ... +2 lines\e[0m\r\n"
+  - delay: 41802
+    content: "\r\n\e[36m⏺\e[0m The `go` directory exists but is empty. Let me create a proper Go implementation following Go conventions:\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mgo/nanocode.go\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 3013
+    content: "\r\n\e[36m⏺\e[0m Now let me create a proper Go module file:\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mgo/go.mod\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2452
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd go && go build -o nanocode . 2>&1\e[0m)\r\n"
+  - delay: 216
+    content: "  \e[2m⎿  # nanocode ... +1 lines\e[0m\r\n"
+  - delay: 3189
+    content: "\r\n\e[32m⏺ Edit\e[0m(\e[2mgo/nanocode.go\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 2158
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd go && go build -o nanocode . 2>&1\e[0m)\r\n"
+  - delay: 544
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 2540
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd go && ls -la && ./nanocode --help 2>&1 || true\e[0m)\r\n"
+  - delay: 30003
+    content: "  \e[2m⎿  error: Command 'cd go && ls -la && ./nanocode --help 2>&1 ||...\e[0m\r\n"
+  - delay: 3518
+    content: "\r\n\e[36m⏺\e[0m The program builds successfully and runs (it's waiting for input since there's no --help flag). Let me verify the build and clean up:\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mls -la go/\e[0m)\r\n"
+  - delay: 7
+    content: "  \e[2m⎿  total 17112 ... +5 lines\e[0m\r\n"
+  - delay: 7647
+    content: "\r\n\e[36m⏺\e[0m The Go implementation is complete. Here's a summary:\r\n\r\n\e[1mCreated files:\e[0m\r\n- `go/nanocode.go` - Main implementation\r\n- `go/go.mod` - Go module file\r\n\r\n\e[1mKey Go conventions followed:\e[0m\r\n- Package `main` with `main()` entry point\r\n- Proper error handling with explicit checks\r\n- Use of standard library packages (`net/http`, `encoding/json`, `bufio`, etc.)\r\n- Idiomatic Go naming (camelCase for unexported, PascalCase for exported)\r\n- Proper resource cleanup with `defer`\r\n- Type definitions for structured data (`ToolArgs`, `toolDef`, API types)\r\n- Constants grouped in `const` blocks\r\n- No unused imports\r\n- Proper timeout handling with goroutines and channels\r\n\r\n\e[1mFeatures implemented (matching Python version):\e[0m\r\n- All 6 tools: `read`, `write`, `edit`, `glob`, `grep`, `bash`\r\n- Anthropic API integration with tool calling\r\n- Agentic loop for multi-step tool use\r\n- ANSI color output\r\n- Conversation clearing (`/c`) and quit (`/q`, `exit`)\r\n- Markdown bold rendering\r\n- File sorting by mtime in glob\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 2494
+    content: "^D\b\b"
+  - delay: 1684
+    content: ^C
+  - delay: 6
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1530
+    content: c
+  - delay: 76
+    content: "\bcd"
+  - delay: 86
+    content: ' '
+  - delay: 133
+    content: g
+  - delay: 79
+    content: o
+  - delay: 124
+    content: "\e[1m/\e[0m"
+  - delay: 340
+    content: "\b\e[0m \b\e[?2004l\r\r\n\e]2;Swairs-MacBook-Pro:~/work/projects/claudoborous/go\a\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/go > \e[00m\e[K\e[?2004h"
+  - delay: 138
+    content: l
+  - delay: 88
+    content: "\bls"
+  - delay: 108
+    content: "\e[?2004l\r\r\ngo.mod      \e[1m\e[31mnanocode\e[39;49m\e[0m    nanocode.go\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/go > \e[00m\e[K\e[?2004h"
+  - delay: 1465
+    content: 'n'
+  - delay: 74
+    content: "\bna"
+  - delay: 100
+    content: 'n'
+  - delay: 343
+    content: "\b \b"
+  - delay: 251
+    content: "\b\bn \b"
+  - delay: 31
+    content: "\b \b"
+  - delay: 34
+    content: "\a"
+  - delay: 161
+    content: .
+  - delay: 86
+    content: "\b./"
+  - delay: 237
+    content: 'n'
+  - delay: 75
+    content: a
+  - delay: 89
+    content: 'n'
+  - delay: 122
+    content: "ocode\e[1m \e[0m"
+  - delay: 378
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 5
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous/go\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 755
+    content: h
+  - delay: 58
+    content: i
+  - delay: 240
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 3527
+    content: "\r\n\e[36m⏺\e[0m Hi! How can I help you with your Go project today?\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 906
+    content: "^C\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous/go > \e[00m\e[K\e[?2004h"
+  - delay: 970
+    content: "\e[?2004l\r\r\n"

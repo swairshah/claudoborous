@@ -1,4 +1,4 @@
-I ran nanoclaude and asked it to read its sourcecode and reimplement in different languages. I had each session recorded with asciinema so that I had a replace later. The summary session looks something like (for typescript)
+I ran nanocode and asked it to read its sourcecode and reimplement in different languages. I had each session recorded with asciinema so that I had a replace later. The summary session looks something like (for typescript)
 
 ```   
 User Message
@@ -42,7 +42,7 @@ I did the same thing with C, rust, go and zig (0.15.2).
 | Zig (mem-leak) | 83         | 20       | 28.8                |
 | Zig (fix)      | 35         | 8        | 10.9                |
 
-It wrote, compiled and manually ran (with bash tool) nanoclaude clones for all langauges. It failed for zig.
+It wrote, compiled and manually ran (with bash tool) nanocode clones for all langauges. It failed for zig.
 ## Zig issue and lessons 
 
 Zig is a newish language and pre-1.0 release and there are usually breaking changes across major releases. Zig 0.15.2 likely wasn't in the model's pre or mid training data. After getting compile failures the model started generating tools to look up Zig's documentation in my computer 

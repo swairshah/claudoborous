@@ -31,11 +31,12 @@ Tool breakdown:
    Edit     █ 1
 ```
 
-I did the same thing with C, rust, go and zig (0.15.2).  
+I did the same thing with C, rust, go, swift and zig (0.15.2).  
 
 | Language       | Tool Calls | Messages | Session Time (Mins) |
 | -------------- | ---------- | -------- | ------------------- |
 | go             | 10         | 5        | 2.4                 |
+| Swift          | 5          | 2        | 2.7 min             |
 | Typescript     | 13         | 5        | 2.3                 |
 | C              | 12         | 9        | 4                   |
 | Rust           | 20         | 4        | 3.5                 |

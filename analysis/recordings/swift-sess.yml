@@ -1,0 +1,343 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/swair/work/projects/claudoborous
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 180
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 38
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 738
+    content: "The powers not delegated to the United States by the Constitution, nor\r\nprohibited by it to the States, are reserved to the States respectively,\r\nor to the people.\r\n\t\t-- U.S. Constitution, Amendment 10. (Bill of Rights)\r\n"
+  - delay: 120
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                                                                   \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1036
+    content: c
+  - delay: 390
+    content: "\b \b"
+  - delay: 327
+    content: p
+  - delay: 208
+    content: "\bpy"
+  - delay: 86
+    content: t
+  - delay: 83
+    content: h
+  - delay: 64
+    content: o
+  - delay: 119
+    content: 'n'
+  - delay: 152
+    content: ' '
+  - delay: 290
+    content: 'n'
+  - delay: 623
+    content: a
+  - delay: 88
+    content: 'n'
+  - delay: 177
+    content: "ocode.py\e[1m \e[0m"
+  - delay: 415
+    content: "\b\e[0m \b\e[?2004l\r\r\n"
+  - delay: 48
+    content: "\e[1mnanocode\e[0m | \e[2mclaude-opus-4-5 | /Users/swair/work/projects/claudoborous\e[0m\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 2232
+    content: c
+  - delay: 111
+    content: h
+  - delay: 78
+    content: e
+  - delay: 145
+    content: c
+  - delay: 88
+    content: k
+  - delay: 102
+    content: ' '
+  - delay: 117
+    content: 'n'
+  - delay: 114
+    content: a
+  - delay: 63
+    content: 'n'
+  - delay: 73
+    content: o
+  - delay: 312
+    content: c
+  - delay: 138
+    content: o
+  - delay: 98
+    content: d
+  - delay: 167
+    content: e
+  - delay: 95
+    content: .
+  - delay: 161
+    content: p
+  - delay: 54
+    content: 'y'
+  - delay: 152
+    content: ' '
+  - delay: 153
+    content: a
+  - delay: 72
+    content: 'n'
+  - delay: 134
+    content: d
+  - delay: 70
+    content: ' '
+  - delay: 1533
+    content: c
+  - delay: 224
+    content: r
+  - delay: 71
+    content: e
+  - delay: 79
+    content: a
+  - delay: 134
+    content: t
+  - delay: 188
+    content: e
+  - delay: 160
+    content: ' '
+  - delay: 88
+    content: a
+  - delay: 135
+    content: ' '
+  - delay: 82
+    content: s
+  - delay: 160
+    content: w
+  - delay: 77
+    content: i
+  - delay: 95
+    content: f
+  - delay: 170
+    content: t
+  - delay: 111
+    content: ' '
+  - delay: 519
+    content: v
+  - delay: 290
+    content: "\b \b"
+  - delay: 224
+    content: i
+  - delay: 80
+    content: m
+  - delay: 224
+    content: p
+  - delay: 69
+    content: l
+  - delay: 83
+    content: e
+  - delay: 87
+    content: m
+  - delay: 74
+    content: e
+  - delay: 94
+    content: 'n'
+  - delay: 100
+    content: t
+  - delay: 68
+    content: a
+  - delay: 90
+    content: t
+  - delay: 32
+    content: i
+  - delay: 62
+    content: o
+  - delay: 23
+    content: 'n'
+  - delay: 96
+    content: ' '
+  - delay: 138
+    content: o
+  - delay: 32
+    content: f
+  - delay: 110
+    content: ' '
+  - delay: 106
+    content: i
+  - delay: 80
+    content: t
+  - delay: 78
+    content: ' '
+  - delay: 91
+    content: i
+  - delay: 71
+    content: 'n'
+  - delay: 56
+    content: ' '
+  - delay: 1113
+    content: '`'
+  - delay: 279
+    content: s
+  - delay: 442
+    content: w
+  - delay: 118
+    content: i
+  - delay: 120
+    content: f
+  - delay: 200
+    content: t
+  - delay: 449
+    content: '`'
+  - delay: 180
+    content: ' '
+  - delay: 224
+    content: d
+  - delay: 109
+    content: i
+  - delay: 99
+    content: r
+  - delay: 79
+    content: e
+  - delay: 163
+    content: c
+  - delay: 208
+    content: t
+  - delay: 65
+    content: o
+  - delay: 153
+    content: r
+  - delay: 90
+    content: 'y'
+  - delay: 738
+    content: "\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n"
+  - delay: 2514
+    content: "\r\n\e[32m⏺ Read\e[0m(\e[2mnanocode.py\e[0m)\r\n  \e[2m⎿     1| # /// script ... +261 lines\e[0m\r\n\r\n\e[32m⏺ Bash\e[0m(\e[2mmkdir -p swift\e[0m)\r\n"
+  - delay: 27
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 60903
+    content: "\r\n\e[36m⏺\e[0m Now I'll create the Swift implementation:\r\n\r\n\e[32m⏺ Write\e[0m(\e[2mswift/nanocode.swift\e[0m)\r\n  \e[2m⎿  ok\e[0m\r\n"
+  - delay: 5414
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mchmod +x swift/nanocode.swift && swift -version\e[0m)\r\n"
+  - delay: 109
+    content: "  \e[2m⎿  Apple Swift version 6.2.3 (swiftlang-6.2.3.3.21 clang-1700.6 ... +2 lines\e[0m\r\n"
+  - delay: 2432
+    content: "\r\n\e[32m⏺ Bash\e[0m(\e[2mcd swift && swiftc -parse nanocode.swift 2>&1\e[0m)\r\n"
+  - delay: 106
+    content: "  \e[2m⎿  (empty)\e[0m\r\n"
+  - delay: 4653
+    content: "\r\n\e[36m⏺\e[0m Swift implementation created at `swift/nanocode.swift`. It includes:\r\n\r\n- \e[1mAll 6 tools\e[0m: `read`, `write`, `edit`, `glob`, `grep`, `bash`\r\n- \e[1mAPI integration\e[0m: Calls Claude API with tool schema\r\n- \e[1mAgentic loop\e[0m: Continues until no more tool calls\r\n- \e[1mANSI colors\e[0m: Same color scheme as Python version\r\n- \e[1mCommands\e[0m: `/q` or `exit` to quit, `/c` to clear conversation\r\n\r\nRun with:\r\n```bash\r\nswift swift/nanocode.swift\r\n# or compile first:\r\nswiftc -O swift/nanocode.swift -o nanocode && ./nanocode\r\n```\r\n\r\n\e[2m────────────────────────────────────────────────────────────────────────────────\e[0m\r\n\e[1m\e[34m❯\e[0m "
+  - delay: 60291
+    content: "^D\b\b"
+  - delay: 8
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                                                                   \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 1238
+    content: l
+  - delay: 78
+    content: "\bls"
+  - delay: 128
+    content: "\e[?2004l\r\r\n"
+  - delay: 11
+    content: "\e[34manalysis\e[39;49m\e[0m    \e[34mC\e[39;49m\e[0m           \e[34mgo\e[39;49m\e[0m          nanocode.py README.md   \e[34mrust\e[39;49m\e[0m        \e[34mswift\e[39;49m\e[0m       \e[34mtypescript\e[39;49m\e[0m  \e[34mzig\e[39;49m\e[0m\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                                                                                   \r \r\r\e[0m\e[27m\e[24m\e[J(base) \e[1;31mmacbook \e[0;39m~/work/projects/claudoborous > \e[00m\e[K\e[?2004h"
+  - delay: 4575
+    content: ls
+  - delay: 415
+    content: "\b\b  \b\b"
+  - delay: 231
+    content: "\e[?2004l\r\r\n"
